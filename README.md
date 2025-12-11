@@ -3,11 +3,6 @@
 
 ---
 
-## Impacto de negocio
-- Reducción de gastos en costes de almacén
-- Reducción de gastos en coste de capital  
-- Incremento de ingresos 
-
 ## Problema
 En el ámbito de retail, conocer el nivel de ventas afecta a toda la cadena de valor
 - ¿Cuánto se va a vender?
