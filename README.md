@@ -1,4 +1,4 @@
-# Forecasting de ventas a nivel tienda-producto: Predicción de demanda diaria para dos supermercados (categoría alimentos)  
+# 📊 Forecasting de ventas a nivel tienda-producto: Predicción de demanda diaria para dos supermercados (categoría alimentos)  
 ### *Predecir las ventas que se van a producir a 8 días vista con LightGBM*
 
 ---
