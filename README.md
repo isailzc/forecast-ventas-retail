@@ -15,9 +15,7 @@ En el ámbito de retail, conocer el nivel de ventas afecta a toda la cadena de v
 - Predicción de ventas a ocho días vista   
 
 ## Resultados
-- Reducción de gastos en costes de almacén
-- Reducción de gastos en coste de capital  
-- Incremento de ingresos
+- El modelo permite estimar demanda futura con un MAE = 5.2 unidades por día, facilitando planificación de inventario.
 - Actualización de forecast semanal
 
 ## Demo
